@@ -5,7 +5,7 @@ The website should give an easy-to-read overview of the project, generously illu
 You can copy the standard format from the previous examples.
 
 To post a new website at https://yourdomain.baulab.info/, you should do the following
- 1. Create a project for the website on github.  It should contain all the website content inside the "public/" subdirectory, including an index.html page there.  See https://github.com/davidbau/unifiedweb as an example.
+ 1. Create a project for the website on github.  It should contain all the website content inside the "public/" subdirectory, including an index.html page there.  See https://github.com/davidbau/unifiedweb as an example. (Make sure to update your Makefile to use "public/" as well)
  2. Make sure David has your github username so that he can add you to the whitelist of github users who can push new domains to the baulab website.  Alternately, ask David to clone your project so it's under the 'github.com/davidbau'.
  3. In your github project, set up a webhook with the following configuration, then push a change.  Your website should show up.
 ```
