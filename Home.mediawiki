@@ -1,0 +1,16 @@
+Welcome to the Bau Lab Onramp wiki!
+
+Find here information about [[Accessing Clusters]]
+
+And about [[Running Jupyter Remotely]]
+
+Installing conda [[Conda Environments]]
+
+Tips for [[Configuring a Mac]]
+
+Needed: tips for Configuring a Windows laptop.
+
+Tips for [[Reconnecting]] to your work after interrupting the network.
+
+How to put data on [[Websites under u and p directories]].
+
